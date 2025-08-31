@@ -5,7 +5,7 @@ import { nanoid } from "nanoid";
 
 const app = express();
 
-const ALLOWED_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173"];
+const ALLOWED_ORIGINS = ["http://localhost:5173", "https://euphonious-biscotti-b7af5c.netlify.app"];
 
 const corsOptions = {
   origin: ALLOWED_ORIGINS,
